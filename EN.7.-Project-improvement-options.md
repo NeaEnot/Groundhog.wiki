@@ -2,7 +2,7 @@ The project was created for its own needs, at the moment all the goals have been
 
 ## New Cloud Storage Implementations
 
-To implement cloud storage, you need to implement the interface Core.Interfaces.Network.INetworkLogic, as well as Core.Interfaces.Network.IBackupLogic, if you plan to support backup.
+To implement cloud storage, you need to implement the interface `Core.Interfaces.Network.INetworkLogic`, as well as `Core.Interfaces.Network.IBackupLogic`, if you plan to support backup.
 
 You can add support for any cloud service you know. And if you, like me, are a pervert, then not only of the cloud (look at the NetworkVk and NetworkTelegram projects).
 
