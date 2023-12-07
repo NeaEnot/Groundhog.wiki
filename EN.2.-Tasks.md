@@ -42,7 +42,7 @@ The planning range is the number of days in advance for which the application ca
 
 The optimization range is the number of days after which completed task instances are deleted from the repository.
 
-These two values are necessary so that the storage does not grow to an unaffordable size. You can set default values in the settings.
+These two values are necessary so that the storage does not grow to an unaffordable size. You can set default values in the [settings](https://github.com/NeaEnot/Groundhog/wiki/EN.4.-Settings#planning-and-optimization-range).
 
 ## Search
 
