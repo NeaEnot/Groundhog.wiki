@@ -10,7 +10,7 @@ Ideally, you should add the ability to switch between different implementations,
 
 ## IOS
 
-In the General Information article, as a side note, it was noted that the iOS app has never been tested or even launched. If you have the opportunity, it makes sense to correct this omission.
+In the [General Information article](https://github.com/NeaEnot/Groundhog/wiki/EN.1.-General-information), as a side note, it was noted that the iOS app has never been tested or even launched. If you have the opportunity, it makes sense to correct this omission.
 
 ## Backup
 
