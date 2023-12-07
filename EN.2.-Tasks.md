@@ -32,3 +32,18 @@ The task will be repeated on the specified days of the week.
 
 The task will be repeated for n number of days, then m number of days the task will not be repeated. You can set several pairs of repetitions, for example: 4-2-3-5 (the task will be repeated for 4 days, it will not be for 2 days, the task will be repeated for 3 days, it will not be for 5 days, again). There must be an even number of numbers.
 
+## Transfering to the next day and offset
+
+By default, at the end of the day, the task instance is considered completed. However, if you set the "Transfer to the next day" flag, the task instance will be rescheduled to the next day (to be more precise, to the current day). If the "Offset next tasks" flag is set, then all subsequent instances of this task will also be shifted.
+
+## Planning and optimization range
+
+The planning range is the number of days in advance for which the application can create task instances. Make sure that the value is greater than the number of days between two instances of the task. For example, if a task is to be repeated every 90 days, the planning distance should be greater than 90.
+
+The optimization range is the number of days after which completed task instances are deleted from the repository.
+
+These two values are necessary so that the storage does not grow to an unaffordable size. You can set default values in the settings.
+
+## Search
+
+Oddly enough, you can search for tasks on the search tab. The search is performed by the substring present in the formulation of the problem. When you select a found task, all its instances will be displayed with the date.
