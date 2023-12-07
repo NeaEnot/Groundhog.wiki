@@ -18,4 +18,4 @@ At the moment, backups are not deleted automatically, and in theory, potentially
 
 ## Others
 
-If you have any ideas for improving the project, you can discuss them with me in telegram via the link https://t.me/nea_enot . However, this is absolutely not necessary.
+If you have any ideas for improving the project, you can discuss them with me in telegram via the link https://t.me/nea_enot. However, this is absolutely not necessary.
